@@ -1,0 +1,47 @@
+/* STEP WRAPPER */
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  border-bottom: 2px solid #ddd;
+}
+
+/* STEP ITEM */
+.step {
+  display: flex;
+  align-items: center;
+  padding-bottom: 10px;
+  position: relative;
+}
+
+/* CIRCLE NUMBER */
+.circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ccc;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+/* LABEL TEXT */
+.label {
+  font-size: 14px;
+  color: #555;
+  padding-bottom: 5px;
+}
+
+/* ACTIVE STEP */
+.step.active .circle {
+  background: #2563eb; /* biru */
+}
+
+.step.active .label {
+  color: #2563eb;
+  font-weight: 600;
+  border-bottom: 2px solid #2563eb; /* underline */
+}
